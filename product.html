@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/gridstyle.css">
+    <title>PRODUCT</title>
+    
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <img src="images/header.jpg" alt="" width="100%">
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="product.html">Products</a>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        
+        <!-- Left / Main Content Area -->
+        <div class="main-content">
+            
+            <!-- Section 1: Welcome -->
+            <div class="card">
+                <h2>Our Catalog</h2>
+                <p>Browse product and defails below</p>
+                <img src="images/product1.jpg" alt="สินค้า1">
+            </div>
+
+            <!-- Section 2: Location Map -->
+            <div class="card">
+                <h2>Product Name</h2>
+                <p>Short dessciption , price , and actions (add to cart , view details)</p>
+                <img src="images/product2.jpg" alt="สินค้า2">
+            </div>
+
+        </div>
+
+        <!-- Right / Sidebar Section (Register Form) -->
+        <aside class="sidebar">
+            <h3>สมัครสมาชิก</h3>
+            <form>
+                <div class="form-group">
+                    <label for="fname">ชื่อ</label>
+                    <input type="text" id="fname" placeholder="ชื่อจริง">
+                </div>
+
+                <div class="form-group">
+                    <label for="lname">นามสกุล</label>
+                    <input type="text" id="lname" placeholder="นามสกุล">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">อีเมล</label>
+                    <input type="email" id="email" placeholder="example@domain.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">รหัสผ่าน</label>
+                    <input type="password" id="password" placeholder="อย่างน้อย 8 ตัวอักษร">
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm-password">ยืนยันรหัสผ่าน</label>
+                    <input type="password" id="confirm-password" placeholder="ยืนยันรหัสผ่าน">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">เบอร์โทรศัพท์</label>
+                    <input type="tel" id="phone" placeholder="083-xxx-xxxx">
+                </div>
+
+                <div class="radio-group">
+                    <label>เพศ</label><br>
+                    <input type="radio" id="male" name="gender">
+                    <label for="male">ชาย</label><br>
+                    <input type="radio" id="female" name="gender">
+                    <label for="female">หญิง</label><br>
+                    <input type="radio" id="other" name="gender">
+                    <label for="other">ไม่ระบุ</label>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="news">
+                    <label for="news">รับข่าวสาร</label>
+                    <input type="checkbox" id="promo">
+                    <label for="promo">โปรโมชั่น</label>
+                    <input type="checkbox" id="event">
+                    <label for="event">กิจกรรม</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="member-type">ประเภทสมาชิก</label>
+                    <select id="member-type">
+                        <option>Premium</option>
+                        <option>VIP</option>
+                        <option>Normal</option>
+                    </select>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">ยอมรับข้อกำหนดและเงื่อนไข</label>
+                </div>
+
+                <button type="submit" class="btn-submit">สมัครสมาชิก</button>
+
+                <p class="privacy-notice">เราจะเก็บข้อมูลของคุณเป็นความลับ</p>
+            </form>
+        </aside>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <img src="images/footer.jpg" alt="" width="100%">
+    </footer>
+</body>
+</html>
